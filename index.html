@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Study Planner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Smart Study Planner</h1>
+  <button id="themeBtn">Dark / Light</button>
+</header>
+<main>
+  <section class="stats">
+    <div><b id="sCount">0</b>Subjects</div>
+    <div><b id="pCount">0</b>Pending topics</div>
+    <div><b id="nextExam">-</b>Days to next exam</div>
+  </section>
+  <section class="card">
+    <h2>Aaj kya padhna hai</h2>
+    <ul id="plan"></ul>
+  </section>
+  <section class="card">
+    <h2>Pomodoro timer</h2>
+    <p id="mode">Padhai</p>
+    <p id="time">25:00</p>
+    <button id="startBtn">Start</button>
+    <button id="resetBtn">Reset</button>
+  </section>
+  <section class="card">
+    <h2>Subject add karo</h2>
+    <form id="subjectForm">
+      <input id="subName" placeholder="Subject name" aria-label="Subject name" required>
+      <input id="examDate" type="date" aria-label="Exam date" required>
+      <button>Add subject</button>
+    </form>
+  </section>
+  <section id="subjects"></section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
